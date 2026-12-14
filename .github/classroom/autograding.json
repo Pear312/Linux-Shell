@@ -1,0 +1,394 @@
+{
+"tests": [
+   {
+       "name": "Test 1",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 2",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 3",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 4",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 5",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/05 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 6",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/06 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 7",
+       "setup": "",
+       "run": "grep 'TEST tests/01_wc/07 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 8",
+       "setup": "",
+       "run": "grep 'TEST tests/02-full-path/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 9",
+       "setup": "",
+       "run": "grep 'TEST tests/02-full-path/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 10",
+       "setup": "",
+       "run": "grep 'TEST tests/02-full-path/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 11",
+       "setup": "",
+       "run": "grep 'TEST tests/02-full-path/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 12",
+       "setup": "",
+       "run": "grep 'TEST tests/02-full-path/05 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 13",
+       "setup": "",
+       "run": "grep 'TEST tests/03-search-1-path/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 4
+   },
+   {
+       "name": "Test 14",
+       "setup": "",
+       "run": "grep 'TEST tests/03-search-1-path/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 4
+   },
+   {
+       "name": "Test 15",
+       "setup": "",
+       "run": "grep 'TEST tests/03-search-1-path/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 16",
+       "setup": "",
+       "run": "grep 'TEST tests/03-search-1-path/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 4
+   },
+   {
+       "name": "Test 17",
+       "setup": "",
+       "run": "grep 'TEST tests/04-search-many-paths/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 18",
+       "setup": "",
+       "run": "grep 'TEST tests/04-search-many-paths/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 19",
+       "setup": "",
+       "run": "grep 'TEST tests/04-search-many-paths/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 20",
+       "setup": "",
+       "run": "grep 'TEST tests/04-search-many-paths/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 21",
+       "setup": "",
+       "run": "grep 'TEST tests/04-search-many-paths/05 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 22",
+       "setup": "",
+       "run": "grep 'TEST tests/05-sequence/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 5
+   },
+   {
+       "name": "Test 23",
+       "setup": "",
+       "run": "grep 'TEST tests/05-sequence/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 5
+   },
+   {
+       "name": "Test 24",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 25",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 26",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 27",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 28",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/05 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 29",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/06 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 30",
+       "setup": "",
+       "run": "grep 'TEST tests/06-redir-out/07 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 31",
+       "setup": "",
+       "run": "grep 'TEST tests/07-redir-err-in/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 32",
+       "setup": "",
+       "run": "grep 'TEST tests/07-redir-err-in/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 33",
+       "setup": "",
+       "run": "grep 'TEST tests/07-redir-err-in/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 34",
+       "setup": "",
+       "run": "grep 'TEST tests/07-redir-err-in/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 2
+   },
+   {
+       "name": "Test 35",
+       "setup": "",
+       "run": "grep 'TEST tests/07-redir-err-in/05 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 1
+   },
+   {
+       "name": "Test 36",
+       "setup": "",
+       "run": "grep 'TEST tests/08-pipe/01 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 37",
+       "setup": "",
+       "run": "grep 'TEST tests/08-pipe/02 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 38",
+       "setup": "",
+       "run": "grep 'TEST tests/08-pipe/03 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   },
+   {
+       "name": "Test 39",
+       "setup": "",
+       "run": "grep 'TEST tests/08-pipe/04 PASSED' out.log",
+       "input": "",
+       "output": "",
+       "comparison": "included",
+       "timeout": 10,
+       "points": 3
+   }
+]
+}
